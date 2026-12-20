@@ -1,0 +1,11 @@
+data/
+weights/
+logs/
+output/
+*.zip
+*.csv
+*.pt
+*.safetensors
+.venv/
+__pycache__/
+.ipynb_checkpoints/
